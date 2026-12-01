@@ -26,15 +26,19 @@ The primary objective of this project is to leverage data analysis and visualiza
 
 ## Data Model
 
+<img src="DOCUMENTS/AtliQ_Grands_support_files/data_model.png" width="800">
+
 
 ## Dashboard Design
 
-![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image1.png)
-![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image2.png)
-![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image3.png)
-![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image4.png)
-![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image5.png)
-![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image6.png)
+
+<img src="DOCUMENTS/AtliQ_Grands_support_files/image1.png" width="800">
+<img src="DOCUMENTS/AtliQ_Grands_support_files/image2.png" width="800">
+<img src="DOCUMENTS/AtliQ_Grands_support_files/image3.png" width="800">
+<img src="DOCUMENTS/AtliQ_Grands_support_files/image4.png" width="800">
+<img src="DOCUMENTS/AtliQ_Grands_support_files/image5.png" width="800">
+<img src="DOCUMENTS/AtliQ_Grands_support_files/image6.png" width="800">
+
 
 
 ## Key Business Insights – AtliQ Grands
