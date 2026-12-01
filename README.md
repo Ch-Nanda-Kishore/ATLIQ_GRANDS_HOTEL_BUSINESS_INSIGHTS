@@ -28,7 +28,7 @@ The primary objective of this project is to leverage data analysis and visualiza
 
 
 ## Dashboard Design
-![DOCUMENTS][AtliQ_Grands_support_files](image 1.png)
+![Dashboard Design](DOCUMENTS/AtliQ_Grands_support_files/image1.png)
 ## Key Business Insights – AtliQ Grands
 
 - Revenue declined by 11.61%, while occupancy (~58%) and customer ratings (~3.26) remained stable, indicating pricing and revenue optimization challenges rather than a major demand decline.
