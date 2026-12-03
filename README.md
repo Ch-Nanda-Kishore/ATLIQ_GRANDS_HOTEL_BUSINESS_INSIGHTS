@@ -1,9 +1,9 @@
 # Hotel Revenue Analysis & Business Insights for AtliQ Grands
 This project is done as a leaning & practice exercise from codebasics resume project challenge  
 
-Challenge details - link
+Challenge details - [Link](https://codebasics.io/challenges/codebasics-resume-project-challenge/4)
 
-Live Dashboard - link
+Live Dashboard - [Link](https://1drv.ms/x/c/9be3e25ac1e3a69f/IQCAjHaqRalgQZr9d1tfANViASkcuOEihYkqVGyqFyGOBgg?e=eymV9U)
 
 ## Problem statement
 
